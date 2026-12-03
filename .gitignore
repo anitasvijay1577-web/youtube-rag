@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated data and vector database
+data/
+*.index
+*.npy
+
+# IDE files
+.vscode/
